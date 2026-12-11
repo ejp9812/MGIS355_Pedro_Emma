@@ -2,9 +2,9 @@
 
 **Description:** A session-entry model that estimates online purchase likelihood and explores a cautious hypothesis for selecting sessions for a randomized discount test.
 
-- **Deployed app:** TODO — deploy `app.py` on Streamlit Community Cloud and add the URL.
-- **Repository:** TODO — add the GitHub repository URL.
-- **Video:** TODO — add the three-minute defense video URL.
+- **Deployed app:** https://mgis355pedroemma-nvt7xb27fwid3pfta4ntj4.streamlit.app/
+- **Repository:** https://github.com/ejp9812/MGIS355_Pedro_Emma.git
+- **Video:** https://youtu.be/fEA8llY0yzQ
 
 ## Run locally
 
